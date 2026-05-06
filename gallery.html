@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Munna Official - The Collection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400..700;1,400..700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#d0c5af",
+                        "surface": "#121414",
+                        "on-primary-container": "#554300",
+                        "inverse-on-surface": "#2f3131",
+                        "on-primary-fixed-variant": "#574500",
+                        "on-tertiary": "#313030",
+                        "primary-container": "#d4af37",
+                        "surface-container-lowest": "#0c0f0f",
+                        "surface-container-high": "#282a2b",
+                        "background": "#121414",
+                        "tertiary-fixed": "#e5e2e1",
+                        "tertiary-container": "#b5b2b2",
+                        "surface-container": "#1e2020",
+                        "error": "#ffb4ab",
+                        "surface-container-highest": "#333535",
+                        "on-secondary-fixed-variant": "#474746",
+                        "on-secondary": "#313030",
+                        "tertiary-fixed-dim": "#c9c6c5",
+                        "on-primary": "#3c2f00",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "inverse-primary": "#735c00",
+                        "primary-fixed-dim": "#e9c349",
+                        "on-surface": "#e2e2e2",
+                        "inverse-surface": "#e2e2e2",
+                        "on-background": "#e2e2e2",
+                        "on-error": "#690005",
+                        "surface-container-low": "#1a1c1c",
+                        "secondary-container": "#474746",
+                        "surface-variant": "#333535",
+                        "surface-bright": "#38393a",
+                        "surface-dim": "#121414",
+                        "secondary": "#c8c6c5",
+                        "on-error-container": "#ffdad6",
+                        "tertiary": "#d0cecd",
+                        "primary-fixed": "#ffe088",
+                        "primary": "#f2ca50",
+                        "on-tertiary-container": "#464545",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "outline-variant": "#4d4635",
+                        "error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#474646",
+                        "surface-tint": "#e9c349",
+                        "on-secondary-container": "#b7b5b4",
+                        "on-primary-fixed": "#241a00",
+                        "secondary-fixed": "#e5e2e1",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "outline": "#99907c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "section-padding": "120px",
+                        "unit": "8px",
+                        "container-max": "1200px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Noto Serif"],
+                        "h2": ["Noto Serif"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "h1": ["Noto Serif"],
+                        "label-caps": ["Inter"]
+                    },
+                    "fontSize": {
+                        "h3": ["32px", { "lineHeight": "1.3", "letterSpacing": "0", "fontWeight": "500" }],
+                        "h2": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "h1": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.15em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+        .radial-gradient-divider {
+            background: radial-gradient(circle, rgba(212,175,55,0.5) 0%, rgba(212,175,55,0) 70%);
+            height: 1px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-[#0A0A0A]/95 dark:bg-[#0A0A0A]/95 backdrop-blur-md font-serif tracking-wide text-neutral-100 docked full-width top-0 z-50 border-b border-neutral-800/50 shadow-none transition-all duration-500 ease-in-out hidden md:block sticky top-0">
+<div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+<div class="text-2xl font-serif italic text-[#D4AF37] dark:text-[#D4AF37]">Munna Official</div>
+<nav class="flex gap-8 items-center">
+<a class="text-neutral-400 hover:text-neutral-200 transition-colors hover:text-[#D4AF37] duration-300" href="login.html">Home</a>
+<a class="text-[#D4AF37] border-b border-[#D4AF37] pb-1 hover:text-[#D4AF37] duration-300" href="gallery.html">Gallery</a>
+<a class="text-neutral-400 hover:text-neutral-200 transition-colors hover:text-[#D4AF37] duration-300" href="stories.html">Stories</a>
+<a class="text-neutral-400 hover:text-neutral-200 transition-colors hover:text-[#D4AF37] duration-300" href="contact.html">Contact</a>
+</nav>
+<a class="text-neutral-400 hover:text-neutral-200 transition-colors hover:text-[#D4AF37] duration-300" href="login.html">Admin</a>
+</div>
+</header>
+<!-- BottomNavBar (Mobile) -->
+<nav class="bg-[#0A0A0A]/90 dark:bg-[#0A0A0A]/90 backdrop-blur-lg font-serif text-[10px] uppercase tracking-widest fixed bottom-0 w-full z-50 rounded-t-2xl border-t border-[#D4AF37]/20 border-t border-white/5 shadow-[0_-10px_40px_rgba(0,0,0,0.8)] tap-highlight-transparent flex justify-around items-center h-16 md:hidden">
+<a class="flex flex-col items-center justify-center text-neutral-500 active:scale-95 transition-transform" href="index.html">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+            Home
+        </a>
+<a class="flex flex-col items-center justify-center text-[#D4AF37] active:scale-95 transition-transform" href="gallery.html">
+<span class="material-symbols-outlined mb-1" data-icon="photo_library">photo_library</span>
+            Gallery
+        </a>
+<a class="flex flex-col items-center justify-center text-neutral-500 active:scale-95 transition-transform" href="stories.html">
+<span class="material-symbols-outlined mb-1" data-icon="auto_stories">auto_stories</span>
+            Stories
+        </a>
+<a class="flex flex-col items-center justify-center text-neutral-500 active:scale-95 transition-transform" href="contact.html">
+<span class="material-symbols-outlined mb-1" data-icon="mail">mail</span>
+            Contact
+        </a>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow pb-32 md:pb-0">
+<!-- Header Section -->
+<section class="pt-section-padding pb-24 px-gutter max-w-container-max mx-auto text-center">
+<h1 class="font-h1 text-h1 text-on-surface mb-6 drop-shadow-md">The Collection</h1>
+<p class="font-h3 text-h3 text-primary-container italic max-w-2xl mx-auto drop-shadow-sm">
+                গল্পের প্রতিটি ফ্রেম একটি কবিতা। <br/>
+<span class="font-body-md text-body-md text-on-surface-variant not-italic mt-4 block tracking-wide">Where every frame is a poem of love and light.</span>
+</p>
+</section>
+<!-- Divider -->
+<div class="max-w-4xl mx-auto px-gutter mb-24">
+<div class="radial-gradient-divider"></div>
+</div>
+<!-- Gallery Grid (Masonry-like using Flex/Grid) -->
+<section class="px-gutter max-w-container-max mx-auto mb-section-padding">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Image Item 1 -->
+<div class="group relative overflow-hidden rounded-DEFAULT border border-outline-variant hover:border-primary-container transition-all duration-500 shadow-[0_4px_40px_rgba(0,0,0,0.4)] bg-surface-container">
+<div class="aspect-[3/4] relative">
+<img alt="Gallery Image 1" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100" data-alt="A breathtaking luxury wedding photograph capturing a tender moment between a couple dressed in opulent traditional attire. The scene is bathed in a warm, golden cinematic light, emphasizing the intricate details of their clothing and jewelry. The background is a soft-focus, grand palatial setting that exudes romance, exclusivity, and high-end editorial elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaoPpyKvITREykYbCGn6TnARO_dqcBb1Jz3dLG1aYiZVuiV07YffRZIYMAbP3SVhLn9WJKY_ueeWtVJXOiClpU1sFazD_lg1C3sNnn9yZtatqbZynzu1Bv-114dVcxbOBEb9cwRGXZBt5IBYxcSFtbZ0s2BlNtfzRfSV48DNmg3uYi7UHU8TJSVQQO3aOKRnmYTgriZcNj9-x6Vl-oY5hCcPncmCXytpWvU68Qzm5rN6I4Yp2hZAXdim8bPvfgRL-daZfd1tFyJOMh"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-500"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-black/40 backdrop-blur-sm">
+<button class="bg-transparent border border-primary-container text-surface-tint rounded-full p-4 hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined" data-icon="fullscreen">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Image Item 2 -->
+<div class="group relative overflow-hidden rounded-DEFAULT border border-outline-variant hover:border-primary-container transition-all duration-500 shadow-[0_4px_40px_rgba(0,0,0,0.4)] bg-surface-container mt-0 lg:mt-12">
+<div class="aspect-square lg:aspect-[4/5] relative">
+<img alt="Gallery Image 2" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100" data-alt="An intimate, softly lit portrait of a bride getting ready in a luxurious suite. The lighting is moody and atmospheric, with deep obsidian shadows contrasting against the delicate, golden glow illuminating her features. The composition is highly editorial, focusing on the refined elegance and quiet romance of the moment before the ceremony." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQhyhLPl9F7uWwGmBkgi2Bg8ZfhuoMwB4AqGAm-PDwwU8mBhsWelEatQ2b_8HmLap4UYX8wPSZsjTf3LNGVK5LX32vyVJ4CB6-qUWj6fm6Jwu100oVulPy-xZnJ4hEY2YAvDPdqa-tw1PYDOER9yqckDRHZr8Apf512u3j5c_wPhfedP7_fsXZxdqDY2QTJd_d_I1qjLFruxfQejp19lAFklPlWDPT-cM8PemmLyUWV2nuF1vG20O_uyDXNc2oiTsrng4HHl6kw9Ok"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-500"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-black/40 backdrop-blur-sm">
+<button class="bg-transparent border border-primary-container text-surface-tint rounded-full p-4 hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined" data-icon="fullscreen">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Image Item 3 -->
+<div class="group relative overflow-hidden rounded-DEFAULT border border-outline-variant hover:border-primary-container transition-all duration-500 shadow-[0_4px_40px_rgba(0,0,0,0.4)] bg-surface-container">
+<div class="aspect-[3/4] relative">
+<img alt="Gallery Image 3" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100" data-alt="A sweeping, cinematic wide shot of a couple walking hand-in-hand through an ancient, majestic courtyard at twilight. The sky is a deep, rich charcoal, and warm golden fairy lights illuminate the scene, creating a sense of intimate luxury. The aesthetic is highly romantic, professional, and evocative of a high-end luxury lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfjxXhU9eyw3OQIxk_yExsf3UB0xnPP1RExmbzTsS-AixTiRomX_jii8kbYBGF-e91T0ICgAbZ1hzoXd0mS1sZU98If82pomR6OsDDPq5brq3BdwpXlZwIN7gzXycafEYt451jIN1Ltnc4KnXY-U0MY4Ig-tvq9wRNhKu3ISk-_p0QdO6eeMs9DVB-DmtKsMeI7rUEke3lIM71_PijKf3SreF_4eNYk0nS8AShumN_FfmUH1GjZRm71yODizM8HRz_ctHzPkJOMV06"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-500"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-black/40 backdrop-blur-sm">
+<button class="bg-transparent border border-primary-container text-surface-tint rounded-full p-4 hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined" data-icon="fullscreen">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Image Item 4 -->
+<div class="group relative overflow-hidden rounded-DEFAULT border border-outline-variant hover:border-primary-container transition-all duration-500 shadow-[0_4px_40px_rgba(0,0,0,0.4)] bg-surface-container mt-0 lg:-mt-12">
+<div class="aspect-[4/3] md:aspect-square relative">
+<img alt="Gallery Image 4" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100" data-alt="A close-up, detail-oriented shot of a luxurious wedding ring resting on richly textured, dark velvet fabric. The lighting is precise and professional, casting a subtle metallic sheen on the gold band. The shallow depth of field creates a soft, atmospheric blur in the background, emphasizing exclusivity and emotional resonance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtUo5RSQ115_9GIUubNlHMbDWbPC-T5ozPF56sLD5RqZ9X47Z6qLEzX6WSNI5QlobF79L7oH_aATaCJhlzT_d_ekH4IGAfIAgJLtY299kcspbQdK331JV7FvEXZ5ktNqe-dd9djG6ZfImzFPavIHC3-NZb2lhr8Zez7ixG1kOtl6QdLGKca7eL0t6Ab4QElQTcdwmshbcTA_1AakNiuX0cp6rWO6XrB50CJK2sn6U63TytOkJESH2JQfCiwIVPUNLOtHqijJbrmhwb"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-500"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-black/40 backdrop-blur-sm">
+<button class="bg-transparent border border-primary-container text-surface-tint rounded-full p-4 hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined" data-icon="fullscreen">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Image Item 5 -->
+<div class="group relative overflow-hidden rounded-DEFAULT border border-outline-variant hover:border-primary-container transition-all duration-500 shadow-[0_4px_40px_rgba(0,0,0,0.4)] bg-surface-container">
+<div class="aspect-[3/4] relative">
+<img alt="Gallery Image 5" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100" data-alt="An elegant, high-contrast black and white portrait of a couple sharing a quiet, intimate look. The image is expertly lit to highlight the contours of their faces, with deep blacks providing a dramatic, luxurious backdrop. The overall mood is sophisticated, timeless, and deeply romantic, fitting a high-end editorial portfolio." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2MwobJigIONQblWHtBxTNPOYrEs3BM0q68BnhnFe9vqn99peDuaGEd-M8ENfNlmBYcYmvvTopX9W4zN6J_uek7SD7qLi_sJmfgQt1Mi4ObTpc-wWo7dGHzVzLxX0-GJAGusJtcZEzBLE58gwKWxeVDSMcoxPtY6FVwak04Au951mzk8RFuk4-xaXpypCkE3oInbXX8CAdwSDpvPpGEA5kGF3zJiKx1O_EWMTPD_xKan23zUyGyy9tIYBs7NY9CMkKAWezX8p-n-fO"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-500"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-black/40 backdrop-blur-sm">
+<button class="bg-transparent border border-primary-container text-surface-tint rounded-full p-4 hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined" data-icon="fullscreen">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Image Item 6 -->
+<div class="group relative overflow-hidden rounded-DEFAULT border border-outline-variant hover:border-primary-container transition-all duration-500 shadow-[0_4px_40px_rgba(0,0,0,0.4)] bg-surface-container mt-0 lg:mt-12">
+<div class="aspect-square lg:aspect-[4/5] relative">
+<img alt="Gallery Image 6" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100" data-alt="A grand, celebratory scene capturing a couple amidst a shower of golden confetti or petals. The lighting is vibrant yet sophisticated, with warm gold tones playing against deep, luxurious background shadows. The composition conveys joy, movement, and an upscale, bespoke event atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCG_W79d2qiKIMuT1iw92K1DA5rcMnJOM8LZ5ymGAfb64fU0abL69TskDZS4dcSim7w_YLKjAKp1cVMAsykrkLPt8HuwsW1P1coA2UEXXWyaE1AOU-d_UJNiPGpc8zw-ASpo7lgWZ2N5oQ4IoJ6xoZoxs9Br7UwIVShg1aEok0f0en7T6x1Z_Tk3ZwUOqx70-93tkXLW-IhsAg88JUAls_fhVOMFQIYogcDzMjrLyXGsjZ-1imUIwjULDrygFz2ItdOV7xKzAkqedjM"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-500"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-black/40 backdrop-blur-sm">
+<button class="bg-transparent border border-primary-container text-surface-tint rounded-full p-4 hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined" data-icon="fullscreen">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating Music Toggle -->
+<button aria-label="Toggle Romantic Music" class="fixed bottom-24 right-6 md:bottom-8 md:right-8 z-50 bg-surface border border-primary-container text-primary-container rounded-full p-3 shadow-[0_0_20px_rgba(212,175,55,0.2)] hover:bg-primary-container/10 transition-colors duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="music_note">music_note</span>
+</button>
+<!-- Footer -->
+<footer class="bg-[#0A0A0A] dark:bg-[#0A0A0A] font-serif text-xs tracking-tighter text-neutral-500 relative bottom-0 w-full py-12 px-8 border-t border-[#D4AF37]/10 no-shadow transition-colors duration-300 flex flex-col items-center gap-6 text-center max-w-7xl mx-auto mt-auto">
+<div class="radial-gradient-divider absolute top-0 left-0 w-full"></div>
+<div class="font-serif italic text-lg text-neutral-200 mb-2">Munna Official</div>
+<nav class="flex flex-wrap justify-center gap-6 mb-4">
+<a class="text-neutral-500 hover:text-[#D4AF37] underline-offset-4 hover:underline" href="#">Privacy Policy</a>
+<a class="text-neutral-500 hover:text-[#D4AF37] underline-offset-4 hover:underline" href="#">Terms of Service</a>
+<a class="text-neutral-500 hover:text-[#D4AF37] underline-offset-4 hover:underline" href="#">Instagram</a>
+<a class="text-neutral-500 hover:text-[#D4AF37] underline-offset-4 hover:underline" href="#">Twitter</a>
+</nav>
+<p>© 2024 Munna Official. Created with Intimacy.</p>
+</footer>
+</body></html>

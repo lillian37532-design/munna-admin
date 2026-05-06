@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact | Munna Official</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Noto+Serif:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#d0c5af",
+                        "surface": "#121414",
+                        "on-primary-container": "#554300",
+                        "inverse-on-surface": "#2f3131",
+                        "on-primary-fixed-variant": "#574500",
+                        "on-tertiary": "#313030",
+                        "primary-container": "#d4af37",
+                        "surface-container-lowest": "#0c0f0f",
+                        "surface-container-high": "#282a2b",
+                        "background": "#121414",
+                        "tertiary-fixed": "#e5e2e1",
+                        "tertiary-container": "#b5b2b2",
+                        "surface-container": "#1e2020",
+                        "error": "#ffb4ab",
+                        "surface-container-highest": "#333535",
+                        "on-secondary-fixed-variant": "#474746",
+                        "on-secondary": "#313030",
+                        "tertiary-fixed-dim": "#c9c6c5",
+                        "on-primary": "#3c2f00",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "inverse-primary": "#735c00",
+                        "primary-fixed-dim": "#e9c349",
+                        "on-surface": "#e2e2e2",
+                        "inverse-surface": "#e2e2e2",
+                        "on-background": "#e2e2e2",
+                        "on-error": "#690005",
+                        "surface-container-low": "#1a1c1c",
+                        "secondary-container": "#474746",
+                        "surface-variant": "#333535",
+                        "surface-bright": "#38393a",
+                        "surface-dim": "#121414",
+                        "secondary": "#c8c6c5",
+                        "on-error-container": "#ffdad6",
+                        "tertiary": "#d0cecd",
+                        "primary-fixed": "#ffe088",
+                        "primary": "#f2ca50",
+                        "on-tertiary-container": "#464545",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "outline-variant": "#4d4635",
+                        "error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#474646",
+                        "surface-tint": "#e9c349",
+                        "on-secondary-container": "#b7b5b4",
+                        "on-primary-fixed": "#241a00",
+                        "secondary-fixed": "#e5e2e1",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "outline": "#99907c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "section-padding": "120px",
+                        "unit": "8px",
+                        "container-max": "1200px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Noto Serif"],
+                        "h2": ["Noto Serif"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "h1": ["Noto Serif"],
+                        "label-caps": ["Inter"]
+                    },
+                    "fontSize": {
+                        "h3": ["32px", { "lineHeight": "1.3", "letterSpacing": "0", "fontWeight": "500" }],
+                        "h2": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "h1": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.15em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .radial-gradient-divider {
+            background: radial-gradient(circle, rgba(212,175,55,0.3) 0%, rgba(212,175,55,0) 70%);
+            height: 1px;
+            width: 100%;
+        }
+        .luxury-input:focus-within .input-line {
+            background-color: theme('colors.primary-container');
+            box-shadow: 0 0 4px rgba(212, 175, 55, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-[#0A0A0A] text-on-background min-h-screen flex flex-col font-body-md antialiased selection:bg-primary-container selection:text-surface">
+<!-- TopAppBar -->
+<header class="bg-[#0A0A0A]/95 dark:bg-[#0A0A0A]/95 backdrop-blur-md docked full-width top-0 z-50 border-b border-neutral-800/50 shadow-none sticky">
+<div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+<div class="text-2xl font-serif italic text-[#D4AF37] dark:text-[#D4AF37] font-h3 text-h3 tracking-wide">
+                Munna Official
+            </div>
+<nav class="hidden md:flex gap-8 items-center font-serif tracking-wide text-neutral-100">
+<a class="text-neutral-400 hover:text-neutral-200 transition-colors hover:text-[#D4AF37] duration-300 transition-all duration-500 ease-in-out font-body-lg text-body-lg" href="index.html">Home</a>
+<a class="text-neutral-400 hover:text-neutral-200 transition-colors hover:text-[#D4AF37] duration-300 transition-all duration-500 ease-in-out font-body-lg text-body-lg" href="gallery.html">Gallery</a>
+<a class="text-neutral-400 hover:text-neutral-200 transition-colors hover:text-[#D4AF37] duration-300 transition-all duration-500 ease-in-out font-body-lg text-body-lg" href="stories.html">Stories</a>
+<a class="text-[#D4AF37] border-b border-[#D4AF37] pb-1 transition-all duration-500 ease-in-out font-body-lg text-body-lg" href="contact.html">Contact</a>
+</nav>
+<div class="hidden md:flex">
+<a class="text-[#D4AF37] dark:text-[#D4AF37] hover:text-[#D4AF37] duration-300 font-label-caps text-label-caps tracking-widest border border-[#D4AF37]/50 px-4 py-2 rounded-DEFAULT transition-all" href="login.html">Admin</a>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col items-center justify-center py-section-padding px-gutter w-full max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h1 class="font-h1 text-h1 text-primary-container mb-4">Get in Touch</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                Let's create something beautiful together. Reach out for inquiries, collaborations, or simply to say hello.
+            </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 w-full relative">
+<!-- Left Column: Contact Info -->
+<div class="flex flex-col gap-8">
+<div class="bg-[#1A1A1A] p-8 rounded-lg relative overflow-hidden group">
+<div class="absolute top-0 left-0 w-full h-1 bg-primary-container/20 group-hover:bg-primary-container transition-colors duration-500"></div>
+<h2 class="font-h2 text-h2 text-primary-container mb-6">Contact Information</h2>
+<div class="flex flex-col gap-6 font-body-md text-body-md">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary-container text-2xl">mail</span>
+<span class="text-on-surface">hello@munnaofficial.com</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary-container text-2xl">call</span>
+<span class="text-on-surface">+880 1234 567890</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary-container text-2xl">chat</span>
+<span class="text-on-surface">WhatsApp: +880 1987 654321</span>
+</div>
+<div class="flex items-center gap-4 mt-4">
+<span class="material-symbols-outlined text-primary-container text-2xl">location_on</span>
+<span class="text-on-surface">Dhaka, Bangladesh</span>
+</div>
+</div>
+<div class="mt-12">
+<h3 class="font-h3 text-h3 text-on-surface-variant mb-4 text-xl">Follow</h3>
+<div class="flex gap-6">
+<a class="text-on-surface hover:text-primary-container transition-colors" href="#"><span class="material-symbols-outlined text-3xl">public</span></a>
+<a class="text-on-surface hover:text-primary-container transition-colors" href="#"><span class="material-symbols-outlined text-3xl">photo_camera</span></a>
+<a class="text-on-surface hover:text-primary-container transition-colors" href="#"><span class="material-symbols-outlined text-3xl">tag</span></a>
+</div>
+</div>
+</div>
+<!-- Decorative Element (Map/Image) -->
+<div class="bg-[#1A1A1A] rounded-lg overflow-hidden h-64 relative">
+<img alt="Dark moody map" class="w-full h-full object-cover opacity-60 hover:opacity-80 transition-opacity duration-500" data-alt="A highly detailed, dark-themed map of Dhaka, Bangladesh, rendered in a luxury aesthetic with subtle gold highlights indicating key locations. The map sits perfectly within a deep obsidian UI, matching the overall professional romanticism of the Munna Official brand." data-location="Dhaka" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjheqeUiKF__0kYW7VHrDmFb6ZypNZYLEl9SBU-GmDhz7p1TU6yyN_ATZQlBTHM0Ie4eksvPFGydVnAlOW-bYSp13avC6c8jn1TiTl5cuN4TZvxZ9EBhAxzRh_PTUK0rY3QqE9LMBfYVksZlq0fQ3GKejRoEze_ri5hLt3A9dvbOQA0cZ8y-SoHKK1BEMmVG3zzinJAOzMvzAO8vSE6JR4fXHqvoM-jwWq8jedNe-FNNYFb_7upOHSIaho3AchQ4Azhm4g6-zs8agM"/>
+</div>
+</div>
+<!-- Right Column: Contact Form -->
+<div class="bg-[#1A1A1A] p-10 rounded-lg border-t border-primary-container/50 shadow-[0_10px_40px_rgba(0,0,0,0.5)]">
+<form class="flex flex-col gap-8">
+<div class="luxury-input relative">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">Name</label>
+<input class="w-full bg-transparent border-none p-0 text-on-surface font-body-md focus:ring-0 peer placeholder-transparent" placeholder="Name" type="text"/>
+<div class="input-line h-[1px] bg-on-surface-variant/30 w-full transition-all duration-300 mt-2"></div>
+</div>
+<div class="luxury-input relative">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">Email / ইমেইল</label>
+<input class="w-full bg-transparent border-none p-0 text-on-surface font-body-md focus:ring-0 peer placeholder-transparent" placeholder="Email" type="email"/>
+<div class="input-line h-[1px] bg-on-surface-variant/30 w-full transition-all duration-300 mt-2"></div>
+</div>
+<div class="luxury-input relative">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">Subject</label>
+<input class="w-full bg-transparent border-none p-0 text-on-surface font-body-md focus:ring-0 peer placeholder-transparent" placeholder="Subject" type="text"/>
+<div class="input-line h-[1px] bg-on-surface-variant/30 w-full transition-all duration-300 mt-2"></div>
+</div>
+<div class="luxury-input relative">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">Message / বার্তা</label>
+<textarea class="w-full bg-transparent border-none p-0 text-on-surface font-body-md focus:ring-0 peer placeholder-transparent resize-none" placeholder="Message" rows="4"></textarea>
+<div class="input-line h-[1px] bg-on-surface-variant/30 w-full transition-all duration-300 mt-2"></div>
+</div>
+<button class="mt-4 border border-primary-container text-on-surface font-label-caps text-label-caps py-4 px-8 rounded-DEFAULT hover:bg-gradient-to-r hover:from-primary-container/20 hover:to-transparent hover:text-primary-container transition-all duration-300 flex items-center justify-center gap-2 group w-full sm:w-auto self-start" type="button">
+<span>Send Message</span>
+<span class="material-symbols-outlined text-lg group-hover:translate-x-1 transition-transform">send</span>
+</button>
+</form>
+</div>
+</div>
+</main>
+<!-- Floating Romantic Music Toggle -->
+<div class="fixed bottom-24 right-8 z-50 md:bottom-8">
+<button class="bg-[#1A1A1A] border border-primary-container/50 rounded-full p-4 shadow-[0_0_20px_rgba(212,175,55,0.15)] hover:bg-primary-container/10 transition-colors text-primary-container flex items-center justify-center group">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">music_note</span>
+</button>
+</div>
+<!-- BottomNavBar (Mobile) -->
+<nav class="bg-[#0A0A0A]/90 dark:bg-[#0A0A0A]/90 backdrop-blur-lg fixed bottom-0 w-full z-50 rounded-t-2xl border-t border-[#D4AF37]/20 border-t border-white/5 shadow-[0_-10px_40px_rgba(0,0,0,0.8)] tap-highlight-transparent flex justify-around items-center h-16 md:hidden">
+<a class="flex flex-col items-center justify-center text-neutral-500 active:scale-95 transition-transform" href="index.html">
+<span class="material-symbols-outlined text-xl mb-1">home</span>
+<span class="font-serif text-[10px] uppercase tracking-widest font-label-caps">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-neutral-500 active:scale-95 transition-transform" href="gallery.html">
+<span class="material-symbols-outlined text-xl mb-1">photo_library</span>
+<span class="font-serif text-[10px] uppercase tracking-widest font-label-caps">Gallery</span>
+</a>
+<a class="flex flex-col items-center justify-center text-neutral-500 active:scale-95 transition-transform" href="stories.html">
+<span class="material-symbols-outlined text-xl mb-1">auto_stories</span>
+<span class="font-serif text-[10px] uppercase tracking-widest font-label-caps">Stories</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#D4AF37] active:scale-95 transition-transform" href="contact.html">
+<span class="material-symbols-outlined text-xl mb-1">mail</span>
+<span class="font-serif text-[10px] uppercase tracking-widest font-label-caps">Contact</span>
+</a>
+</nav>
+<!-- Footer -->
+<footer class="bg-[#0A0A0A] dark:bg-[#0A0A0A] relative bottom-0 w-full py-12 px-8 border-t border-[#D4AF37]/10 no-shadow flex flex-col items-center gap-6 text-center max-w-7xl mx-auto mt-auto pb-24 md:pb-12">
+<div class="radial-gradient-divider absolute top-0 left-0"></div>
+<div class="font-serif italic text-lg text-neutral-200 font-h3 text-h3">
+            Munna Official
+        </div>
+<div class="flex gap-6 font-serif text-xs tracking-tighter text-neutral-500 font-label-caps text-label-caps uppercase">
+<a class="text-neutral-500 hover:text-[#D4AF37] underline-offset-4 hover:underline transition-colors duration-300" href="#">Privacy Policy</a>
+<a class="text-neutral-500 hover:text-[#D4AF37] underline-offset-4 hover:underline transition-colors duration-300" href="#">Terms of Service</a>
+<a class="text-neutral-500 hover:text-[#D4AF37] underline-offset-4 hover:underline transition-colors duration-300" href="#">Instagram</a>
+<a class="text-neutral-500 hover:text-[#D4AF37] underline-offset-4 hover:underline transition-colors duration-300" href="#">Twitter</a>
+</div>
+<div class="font-serif text-xs tracking-tighter text-neutral-500 font-body-md text-body-md text-sm mt-4">
+            © 2026 Munna Official. Created with Intimacy.
+        </div>
+</footer>
+</body></html>
